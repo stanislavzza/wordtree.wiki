@@ -1,0 +1,34 @@
+# Introduction
+
+This Shiny app runs from R with RStudio and various libraries installed. There are two stages to using this software. 
+
+1. Identify the corpus of text you want to use. This should ideally be at least hundreds of thousands of words, if not larger. Clean the corpus and regularize it in the way described on the next page. Then run create the wordvectors as shown there. The output will be two files--one with the cleaned corpus text and the other with the vector model of the word associations. These two files are required to run the app.
+2. Launch the app and load the text and model. The app allows you to explore the corpus by exploring the model at one point--either a word or algebra done on words via the vector model.
+
+To try out the app without going through step 1, I have created sample files using the Project Gutenberg text of the King James Bible (I stripped out the meta-data first, including passage references). You can download these two files and go to step 2 above. 
+
+* [KJ Bible processed text](https://furman.box.com/s/2kptjtzjp91dhr1od82z0bthsuk210jx)
+* [KJ Bible word vectors](https://furman.box.com/s/n25psod2d2krxgtvqrmrw1gikjkvftaz)
+
+For illustration purposes, there is one modification to the text, viz, I replaced the word "love" in the old testament with "loveot" and in the new testament with "lovent" so that you can try out some algebra (try entering "lovent-loveot").
+
+## Installation
+All of the software is freely obtainable.
+
+1. Install R [here's the windows page](https://cran.r-project.org/bin/windows/base/)
+2. Install [RStudio](https://www.rstudio.com/products/rstudio/download/)
+3. Install Rtools [see this page for windows](https://github.com/stan-dev/rstan/wiki/Install-Rtools-for-Windows)
+4. Install the libraries you need by running these commands at the R command prompt in RStudio
+a. install.packages("devtools") # allows installing packages from github
+b. library(devtools) # turn on the library
+c. install_github("bmschmidt/wordVectors") # install the wordVectors library
+d. install.packages(c("shiny","dplyr","tidy","igraph","ggvis","stringr","tsne","tm","readr"))
+
+If you haven't used R before, you may run into a snag somewhere along the way. Finding a local expert can ease the pain. I have had heartburn getting Rtools hooked up correctly. It may take a bit to download and install all the packages and their dependencies. The console window at the bottom of Rstudio will tell you if you have errors, and you may have to run it more than once if there's a dependency problem (i.e. a package that is a prerequisite to the one you're loading--it will be installed first, but sometimes things go awry). 
+
+## Background
+I highly recommend reading [Ben Schmidt's blog](http://bookworm.benschmidt.org/posts/2015-10-25-Word-Embeddings.html) post on the use of word embeddings (vectors) in digital humanities. The heavy lifting is done by his package wordVectors, which implements the word2vec algorithm released by Google a couple of years ago. 
+
+
+
+
