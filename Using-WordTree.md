@@ -3,4 +3,4 @@ Texts are high-dimensional objects, which we normally scan linearly (reading), m
 
 The intent of this app is to allow interactive visual inspection of this context. The interactivity is via choosing the word to inspect, and then creating a dynamic representation of the "neighborhood" induced by the cosine distance to other words. For example, here is a static version of the the neighborhood of "tree" in the sample data provided (the KJ Bible).
 
-![](https://furman.box.com/s/bgz8m30gocibnia9invo55wff0rydnvs)
+![](https://furman.app.box.com/representation/file_version_132309618893/image_2048/1.png)
