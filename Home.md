@@ -26,6 +26,14 @@ d. install.packages(c("shiny","dplyr","tidy","igraph","ggvis","stringr","tsne","
 
 If you haven't used R before, you may run into a snag somewhere along the way. Finding a local expert can ease the pain. I have had heartburn getting Rtools hooked up correctly. It may take a bit to download and install all the packages and their dependencies. The console window at the bottom of Rstudio will tell you if you have errors, and you may have to run it more than once if there's a dependency problem (i.e. a package that is a prerequisite to the one you're loading--it will be installed first, but sometimes things go awry). 
 
+Download the applications files ui.R and server.R and put them in a folder like "wordTree" or something. 
+
+## Launching the application
+
+Run RStudio to get started, and use the file menu to open either ui.R or server.R (it doesn't matter which) from the folder you created. Use the "run" button near the top middle to launch the application. 
+
+![](http://i.imgur.com/u44tyj4.png)
+
 ## Background
 I highly recommend reading [Ben Schmidt's blog](http://bookworm.benschmidt.org/posts/2015-10-25-Word-Embeddings.html) post on the use of word embeddings (vectors) in digital humanities. The heavy lifting is done by his package wordVectors, which implements the word2vec algorithm released by Google a couple of years ago. 
 
