@@ -12,7 +12,7 @@ There is no one way to clean up the text you're using, but here's some sample co
     setwd("D:/MyR/Research")
 
     corpus <- read.csv("Peer reviews.csv",allowEscapes=TRUE,as.is=TRUE)
-    corpus <- corpus %>% filter(Org_Name == "University of South Florida Tampa", Grader_Role == "Student") %>%
+    corpus <- corpus %>% filter(Grader_Role == "Student") %>%
       mutate( Comments = paste(P1T1_Text,P2T1_Text, P3T1_Text, P4T1_Text, P5T1_Text, Overall_Comments)) %>%
       select(Comments)
     corpus <- paste(corpus$Comments, collapse = " ")
