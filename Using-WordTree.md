@@ -38,7 +38,9 @@ _Figure 4. Randomly selected quotes that contain "tree"_
 
 To get a better sense of how the word neighbors of a search term relate to one another, use the Network tab. The interface is not completely intuitive here. The sequence is:
 
-1. Enter the search term and click "Go." Choose the number of words you want to see on the left slider and click "Generate Network." Use the right slider to dynamically change the tree by increasing or decreasing the threshold of connectivity, which is how close words have to be (in cosine distance) to be connected. The interface here uses similarity = 1 - distance, for no good reason. In other words, higher = closer on this screen. 
+1. Enter the search term and click "Go." 
+2. Choose the number of words you want to see on the left slider and click "Generate Network." 
+3. Use the right slider to dynamically change the tree by increasing or decreasing the threshold of connectivity, which is how close words have to be (in cosine distance) to be connected. The interface here uses similarity = 1 - distance, for no good reason. In other words, higher = closer on this screen. 
 
 See Figure 1 above for an example. You can use the mouse to roll over a word to find its frequency. Note that, like a subway map, the distances of the line connectors carry no meaning--it's only the connectivity that matters. The arrangement on the screen is decided by presentation values (an algorithm attempts to make an orderly display), not to carry any meaning about the distances between words. As the right hand slider is moved to the left, the threshold for similarity is increased (i.e. distance threshold is decreased), and you'll see fewer connections--only the ones that meet that criterion. 
 
