@@ -9,7 +9,7 @@ There is no one way to clean up the text you're using, but here's some sample co
     library(tm)
     library(readr)
 
-    setwd("D:/MyR/Research")
+    setwd("D:/Research/PeerReview")
 
     corpus <- read.csv("Peer reviews.csv",allowEscapes=TRUE,as.is=TRUE)
     corpus <- corpus %>% filter(Grader_Role == "Student") %>%
