@@ -15,14 +15,14 @@ For illustration purposes, there is one modification to the text, viz, I replace
 ## Installation
 All of the software is freely obtainable.
 
-1. Install R [here's the windows page](https://cran.r-project.org/bin/windows/base/)
+1. Install R -- [here's the windows page](https://cran.r-project.org/bin/windows/base/)
 2. Install [RStudio](https://www.rstudio.com/products/rstudio/download/)
-3. Install Rtools [see this page for windows](https://github.com/stan-dev/rstan/wiki/Install-Rtools-for-Windows)
+3. Install Rtools -- [see this page for windows](https://github.com/stan-dev/rstan/wiki/Install-Rtools-for-Windows)
 4. Install the libraries you need by running these commands at the R command prompt in RStudio
-a. install.packages("devtools") # allows installing packages from github
-b. library(devtools) # turn on the library
-c. install_github("bmschmidt/wordVectors") # install the wordVectors library
-d. install.packages(c("shiny","dplyr","tidy","igraph","ggvis","stringr","tsne","tm","readr"))
+5. install.packages("devtools") # allows installing packages from github
+6. library(devtools) # turn on the library
+7. install_github("bmschmidt/wordVectors") # install the wordVectors library
+8. install.packages(c("shiny","dplyr","tidy","igraph","ggvis","stringr","tsne","tm","readr"))
 
 If you haven't used R before, you may run into a snag somewhere along the way. Finding a local expert can ease the pain. I have had heartburn getting Rtools hooked up correctly. It may take a bit to download and install all the packages and their dependencies. The console window at the bottom of Rstudio will tell you if you have errors, and you may have to run it more than once if there's a dependency problem (i.e. a package that is a prerequisite to the one you're loading--it will be installed first, but sometimes things go awry). 
 
