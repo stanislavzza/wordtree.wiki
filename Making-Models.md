@@ -36,3 +36,4 @@ This is one line once the text is ready:
 
     model = train_word2vec("all_comments_prepped.txt",output="all_comments_vectors.bin",threads = 3,vectors = 100,window=12,force=T)
 
+At this point you have both the files needed to run the app: the text file ends with "txt" and the model with "bin."
