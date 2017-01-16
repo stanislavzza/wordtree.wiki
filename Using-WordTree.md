@@ -4,6 +4,7 @@ Texts are high-dimensional objects, which we normally scan linearly (reading), m
 The intent of this app is to allow interactive visual inspection of this context. The interactivity is via choosing the word to inspect, and then creating a dynamic representation of the "neighborhood" induced by the cosine distance to other words. For example, here is a static version of the the neighborhood of "tree" in the sample data provided (the KJ Bible).
 
 ![](http://i.imgur.com/iCkyld9.png)
+
 _Figure 1. Word Tree showing the neighborhood of "tree." The sliders allow for adjusting the threshold for nearness and the number of words shown._
 
 
@@ -16,6 +17,7 @@ After the application is launched, use the two file upload interfaces to supply 
 After loading the required files, you'll see the interface change to a word frequency explorer. You can use the search bar to look for a particular word, or sort by frequency by clicking the arrows at the top.
 
 ![](http://i.imgur.com/Xkxsxsb.png)
+
 _Figure 2. The frequency browser, which appears after loading the data._
 
 You can use the tab at the top to come back to the frequency browser later if you like.
@@ -25,6 +27,7 @@ You can use the tab at the top to come back to the frequency browser later if yo
 Entering a word in the left search bar "Which word to inspect?" will find the closest neighbors to that word, using [cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity). Smaller distances mean that in the model, the words are in some sense closer. As a heuristic we can think of it as a kind of semantic distance, so that synonyms end up close to one another, plurals end up close to the singulars of nouns, and so on.
 
 ![](http://i.imgur.com/dN1iuya.png)
+
 _Figure 3. The target term "tree" is close to "fig" because they are so often used together._
 
 ## Quotes
@@ -32,6 +35,7 @@ _Figure 3. The target term "tree" is close to "fig" because they are so often us
 The Quotes tab shows randomly selected texts that have the target word in the middle. Usually, punctuation will be removed, and other regularizations imposed (e.g. all lower case). 
 
 ![](http://i.imgur.com/J9OFSFb.png)
+
 _Figure 4. Randomly selected quotes that contain "tree"_
 
 ## Trees (Networks)
