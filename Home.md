@@ -40,7 +40,7 @@ I highly recommend reading [Ben Schmidt's blog](http://bookworm.benschmidt.org/p
 For a more technical explanation of what's going on, see ["Word2Vec Parameter Training Explained"](http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf) by Xin Rong. 
 
 For a comparison to matrix-factorization methods (e.g. LSA) see [Neural Word Embedding
-as Implicit Matrix Factorization](https://papers.nips.cc/paper/5477-neural-word-embedding-as-implicit-matrix-factorization.pdf) by Levy and Goldberg. The latter also has some accessible slides on the topic here.
+as Implicit Matrix Factorization](https://papers.nips.cc/paper/5477-neural-word-embedding-as-implicit-matrix-factorization.pdf) by Levy and Goldberg.
 
 Other references:
 * [The Role of Context Types and Dimensionality in Learning Word Embeddings](https://arxiv.org/pdf/1601.00893.pdf)
