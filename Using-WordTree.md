@@ -6,11 +6,36 @@ The intent of this app is to allow interactive visual inspection of this context
 ![](http://i.imgur.com/iCkyld9.png)
 _Figure 1. Word Tree showing the neighborhood of "tree." The sliders allow for adjusting the threshold for nearness and the number of words shown._
 
- 
 
 ## Loading Data
 
-After the application is launched, use the two file upload interfaces to supply the text and the model. 
+After the application is launched, use the two file upload interfaces to supply the text and the model. Note that these have to be created prior to running wordTree. This is usually a time-consuming operation, involving cleaning up the text corpus and numerically calculating the model. A large corpus can take a long time to model (minutes, hours, weeks, depending on the size and your computing power). To see how to do that, please refer to the "creating models" page of this wiki.
+
+## Word Frequencies
+
+After loading the required files, you'll see the interface change to a word frequency explorer. You can use the search bar to look for a particular word, or sort by frequency by clicking the arrows at the top.
+
+![](http://i.imgur.com/Xkxsxsb.png)
+_Figure 2. The frequency browser, which appears after loading the data._
+
+You can use the tab at the top to come back to the frequency browser later if you like.
+
+## Word Neighbors
+
+Entering a word in the left search bar "Which word to inspect?" will find the closest neighbors to that word, using [cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity). Smaller distances mean that in the model, the words are in some sense closer. As a heuristic we can think of it as a kind of semantic distance, so that synonyms end up close to one another, plurals end up close to the singulars of nouns, and so on.
+
+![](http://i.imgur.com/dN1iuya.png)
+_Figure 3. The target term "tree" is close to "fig" because they are so often used together._
+
+## Trees (Networks)
+To get a better sense of how the word neighbors of a search term relate to one another, use the Network tab. The interface is not completely intuitive here. The sequence is:
+
+1. Enter the search term and click "Go." Choose the number of words you want to see on the left slider and click "Generate Network." Use the right slider to dynamically change the tree by increasing or decreasing the threshold of connectivity, which is how close words have to be (in cosine distance) to be connected. The interface here uses similarity = 1 - distance, for no good reason. In other words, higher = closer on this screen. 
+
+![](http://i.imgur.com/dN1iuya.png)
+_Figure 4. 
+
+
 
 ## Vector Arithmetic
 
