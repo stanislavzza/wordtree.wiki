@@ -1,0 +1,6 @@
+# Rationale
+Texts are high-dimensional objects, which we normally scan linearly (reading), making it difficult to distill generalities; it's only with great effort that concordances and indices are produced by hand. Many kinds of text processing reduce the dimensionality in one way or another, to report back some aspect or other of a text or corpus. This inevitably gives up something, and the method used determines that--an ngram approach has a fixed scope of context, for example. The method of word representations in a geometrical space trained by an artificial neural net are no different--we get only a kind of contextual information about a particular word (or, as we shall see, arithmetic calculations on words).
+
+The intent of this app is to allow interactive visual inspection of this context. The interactivity is via choosing the word to inspect, and then creating a dynamic representation of the "neighborhood" induced by the cosine distance to other words. For example, here is a static version of the the neighborhood of "tree" in the sample data provided (the KJ Bible).
+
+![](https://furman.box.com/s/bgz8m30gocibnia9invo55wff0rydnvs)
