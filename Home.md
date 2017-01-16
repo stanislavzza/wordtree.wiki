@@ -40,4 +40,7 @@ Other references:
 * [word2vec Explained: Deriving Mikolov et al.’s
 Negative-Sampling Word-Embedding Method](https://arxiv.org/pdf/1402.3722v1.pdf)
 * [Predicting Student Grade Based on Free-Style Comments Using Word2Vec and ANN by Considering Prediction Results Obtained in Consecutive Lessons](https://eric.ed.gov/?id=ED560772) (NB. Paywall)
+* [Distributed Representations of Sentences and Documents](https://cs.stanford.edu/~quocle/paragraph_vector.pdf)
+* [Skip-thought Vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)
+
 
