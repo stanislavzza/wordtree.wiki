@@ -6,6 +6,8 @@ The intent of this app is to allow interactive visual inspection of this context
 ![](http://i.imgur.com/iCkyld9.png)
 _Figure 1. Word Tree showing the neighborhood of "tree." The sliders allow for adjusting the threshold for nearness and the number of words shown._
 
+ 
+
 ## Loading Data
 
 After the application is launched, use the two file upload interfaces to supply the text and the model. 
