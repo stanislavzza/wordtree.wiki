@@ -9,13 +9,16 @@ There is no one way to clean up the text you're using, but here's some sample co
     library(tm)
     library(readr)
 
-    setwd("D:/Research/PeerReview")
+    setwd("corpusFolder")
+    # combine the individual files into a single one
+    file_list <- list.files()
+    corpus <- ""
+    for(f in file_list){
+      corpus <- paste(corpus, read_file(f), collapse = " ")
+      print(f)
+    }
 
-    corpus <- read.csv("Peer reviews.csv",allowEscapes=TRUE,as.is=TRUE)
-    corpus <- corpus %>% filter(Grader_Role == "Student") %>%
-      mutate( Comments = paste(P1T1_Text,P2T1_Text, P3T1_Text, P4T1_Text, P5T1_Text, Overall_Comments)) %>%
-      select(Comments)
-    corpus <- paste(corpus$Comments, collapse = " ")
+    # substitute your own clean-up code here
     corpus<- str_replace_all(corpus,"[^[:graph:]]", " ")  # get rid of bad chars
     corpus <- gsub("[^[:alnum:] ]", " ", corpus)
     corpus<- tolower(corpus)
@@ -28,7 +31,7 @@ There is no one way to clean up the text you're using, but here's some sample co
     writeLines(corpus, fileConn)
     close(fileConn)
 
-This code doesn't "fix" apostrophes, which you might want to do. At the end of it, it creates a file (all_comments_prepped.txt in this case) which has the cleaned-up corpus ready for modeling.
+This creates a file (all_comments_prepped.txt) that has the cleaned-up corpus ready for modeling.
 
 ## Creating the Model
 
